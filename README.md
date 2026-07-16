@@ -25,17 +25,17 @@ O mercado de apostas esportivas online expandiu-se massivamente, impulsionado po
 
 ## 📚 Curadoria de Fontes
 
-Para alimentar o NotebookLM e estruturar nossa base de conhecimento livre de alucinações genéricas, criamos e selecionamos 3 artigos técnicos estruturados. Você pode acessá-los diretamente na pasta [fontes/](file:///C:/Users/gregs/.gemini/antigravity/scratch/miniguia-estudos-notebooklm/fontes/):
+Para alimentar o NotebookLM e estruturar nossa base de conhecimento livre de alucinações genéricas, criamos e selecionamos 3 artigos técnicos estruturados. Você pode acessá-los diretamente na pasta [fontes/](file:///C:/Users/gregs/.gemini/antigravity/scratch/Algoritimo%20das%20BETs/fontes/):
 
-1. **[Fonte 1: Modelos Probabilísticos](file:///C:/Users/gregs/.gemini/antigravity/scratch/miniguia-estudos-notebooklm/fontes/fonte1_modelagem_probabilistica.md)**: Detalhamento matemático da **Distribuição de Poisson** e do **Sistema de Rating Elo**.
-2. **[Fonte 2: Precificação e Risco das Casas](file:///C:/Users/gregs/.gemini/antigravity/scratch/miniguia-estudos-notebooklm/fontes/fonte2_funcionamento_odds_casas.md)**: Explicação sobre **Odds**, **Probabilidade Implícita**, **Overround** e balanceamento do fluxo de capital.
-3. **[Fonte 3: IA e Aprendizado de Máquina](file:///C:/Users/gregs/.gemini/antigravity/scratch/miniguia-estudos-notebooklm/fontes/fonte3_machine_learning_apostas.md)**: Engenharia de variáveis, papel do **Expected Goals (xG)**, algoritmos de classificação (**XGBoost**, **Regressão Logística**) e o processo de **Backtesting**.
+1. **[Fonte 1: Modelos Probabilísticos](file:///C:/Users/gregs/.gemini/antigravity/scratch/Algoritimo%20das%20BETs/fontes/fonte1_modelagem_probabilistica.md)**: Detalhamento matemático da **Distribuição de Poisson** e do **Sistema de Rating Elo**.
+2. **[Fonte 2: Precificação e Risco das Casas](file:///C:/Users/gregs/.gemini/antigravity/scratch/Algoritimo%20das%20BETs/fontes/fonte2_funcionamento_odds_casas.md)**: Explicação sobre **Odds**, **Probabilidade Implícita**, **Overround** e balanceamento do fluxo de capital.
+3. **[Fonte 3: IA e Aprendizado de Máquina](file:///C:/Users/gregs/.gemini/antigravity/scratch/Algoritimo%20das%20BETs/fontes/fonte3_machine_learning_apostas.md)**: Engenharia de variáveis, papel do **Expected Goals (xG)**, algoritmos de classificação (**XGBoost**, **Regressão Logística**) e o processo de **Backtesting**.
 
 ---
 
 ## 🧠 Engenharia de Prompts & "Cicatrizes"
 
-A interação com a inteligência artificial do NotebookLM foi refinada através de testes. Documentamos nossa curva de aprendizado e ajustes no documento de **[Testes e Cicatrizes](file:///C:/Users/gregs/.gemini/antigravity/scratch/miniguia-estudos-notebooklm/prompts/testes_e_cicatrizes.md)**.
+A interação com a inteligência artificial do NotebookLM foi refinada através de testes. Documentamos nossa curva de aprendizado e ajustes no documento de **[Testes e Cicatrizes](file:///C:/Users/gregs/.gemini/antigravity/scratch/Algoritimo%20das%20BETs/prompts/testes_e_cicatrizes.md)**.
 
 ### Exemplos do Processo de Refinamento:
 
@@ -61,10 +61,10 @@ Consolidação dos conhecimentos adquiridos por meio da IA e da curadoria das fo
 *   **A Regra de Ouro**: A única forma de vencer o sistema a longo prazo é encontrar **Apostas de Valor (Value Bets)**, ou seja, odds oferecidas maiores do que as probabilidades reais do evento se concretizar, gerindo o dinheiro usando o **Critério de Kelly** para mitigar riscos de falência.
 
 ### 🔍 Glossário e Conceitos Aprendidos
-Consulte o dicionário de termos matemáticos e do mercado no arquivo **[Glossário Técnico](file:///C:/Users/gregs/.gemini/antigravity/scratch/miniguia-estudos-notebooklm/miniguia/glossario.md)**.
+Consulte o dicionário de termos matemáticos e do mercado no arquivo **[Glossário Técnico](file:///C:/Users/gregs/.gemini/antigravity/scratch/Algoritimo%20das%20BETs/miniguia/glossario.md)**.
 
 ### 📋 Prompts de Estudo Reutilizáveis
-Acesse uma lista pronta de instruções para colar na IA e impulsionar suas próximas revisões em **[Prompts Reutilizáveis](file:///C:/Users/gregs/.gemini/antigravity/scratch/miniguia-estudos-notebooklm/miniguia/prompts_reutilizaveis.md)**.
+Acesse uma lista pronta de instruções para colar na IA e impulsionar suas próximas revisões em **[Prompts Reutilizáveis](file:///C:/Users/gregs/.gemini/antigravity/scratch/Algoritimo%20das%20BETs/miniguia/prompts_reutilizaveis.md)**.
 
 ---
 
@@ -72,8 +72,8 @@ Acesse uma lista pronta de instruções para colar na IA e impulsionar suas pró
 
 1. **Clone o repositório**:
    ```bash
-   git clone https://github.com/SEU-USUARIO/miniguia-estudos-notebooklm.git
-   cd miniguia-estudos-notebooklm
+   git clone https://github.com/SEU-USUARIO/Algoritimo%20das%20BETs.git
+   cd Algoritimo%20das%20BETs
    ```
 
 2. **Acesse o Google NotebookLM**:
